@@ -1,0 +1,58 @@
+test_blacklist_modules_exist (tests.test_architecture_imports.TestImportDirection.test_blacklist_modules_exist)
+自检：黑名单里的 agent.* 必须对应真实模块（防止拼写错导致漏拦）。 ... ok
+test_no_banned_imports (tests.test_architecture_imports.TestImportDirection.test_no_banned_imports) ... ok
+test_no_file_io_network_subprocess (tests.test_architecture_imports.TestImportDirection.test_no_file_io_network_subprocess) ... ok
+test_no_scan_directory_text (tests.test_architecture_imports.TestImportDirection.test_no_scan_directory_text) ... ok
+test_package_has_expected_modules (tests.test_architecture_imports.TestImportDirection.test_package_has_expected_modules)
+验证包内确实存在预期模块（防止空壳）。 ... ok
+test_violating_import_is_detected (tests.test_architecture_imports.TestImportDirection.test_violating_import_is_detected)
+自检：喂一条违规 import 必须报。 ... ok
+test_config_hash_deterministic (tests.test_analysis_contracts.TestConfigSnapshot.test_config_hash_deterministic) ... ok
+test_has_max_rendered_prompt_bytes (tests.test_analysis_contracts.TestConfigSnapshot.test_has_max_rendered_prompt_bytes) ... ok
+test_analysis_result_stop_reason_enum (tests.test_analysis_contracts.TestFieldOwnership.test_analysis_result_stop_reason_enum) ... ok
+test_platform_expired_normalization (tests.test_analysis_contracts.TestFieldOwnership.test_platform_expired_normalization) ... ok
+test_task_stop_reason_is_different_enum (tests.test_analysis_contracts.TestFieldOwnership.test_task_stop_reason_is_different_enum) ... ok
+test_negative_complete_with_stop_reason (tests.test_analysis_contracts.TestINV1.test_negative_complete_with_stop_reason) ... ok
+test_negative_ok_with_skipped (tests.test_analysis_contracts.TestINV1.test_negative_ok_with_skipped) ... ok
+test_positive_all_ok (tests.test_analysis_contracts.TestINV1.test_positive_all_ok) ... ok
+test_negative_degraded_with_skipped (tests.test_analysis_contracts.TestINV2.test_negative_degraded_with_skipped) ... ok
+test_negative_degraded_with_stop_reason (tests.test_analysis_contracts.TestINV2.test_negative_degraded_with_stop_reason) ... ok
+test_positive_one_degraded (tests.test_analysis_contracts.TestINV2.test_positive_one_degraded) ... ok
+test_negative_stopped_without_skipped (tests.test_analysis_contracts.TestINV3.test_negative_stopped_without_skipped) ... ok
+test_negative_stopped_without_stop_reason (tests.test_analysis_contracts.TestINV3.test_negative_stopped_without_stop_reason) ... ok
+test_positive_stopped (tests.test_analysis_contracts.TestINV3.test_positive_stopped) ... ok
+test_negative_complete_rewritten (tests.test_analysis_contracts.TestINV4.test_negative_complete_rewritten) ... ok
+test_positive_complete_untouched (tests.test_analysis_contracts.TestINV4.test_positive_complete_untouched) ... ok
+test_negative_degraded_without_reason (tests.test_analysis_contracts.TestINV5.test_negative_degraded_without_reason) ... ok
+test_negative_degraded_without_trace (tests.test_analysis_contracts.TestINV5.test_negative_degraded_without_trace) ... ok
+test_positive_degraded_with_degradation_notes (tests.test_analysis_contracts.TestINV5.test_positive_degraded_with_degradation_notes) ... ok
+test_positive_degraded_with_node_errors (tests.test_analysis_contracts.TestINV5.test_positive_degraded_with_node_errors) ... ok
+test_negative_ok_with_reason (tests.test_analysis_contracts.TestINV6.test_negative_ok_with_reason) ... ok
+test_positive_ok_reason_none (tests.test_analysis_contracts.TestINV6.test_positive_ok_reason_none) ... ok
+test_negative_duplicate_stage (tests.test_analysis_contracts.TestINV7.test_negative_duplicate_stage) ... ok
+test_negative_missing_stage (tests.test_analysis_contracts.TestINV7.test_negative_missing_stage) ... ok
+test_negative_wrong_derivation (tests.test_analysis_contracts.TestINV7.test_negative_wrong_derivation) ... ok
+test_positive_derivation (tests.test_analysis_contracts.TestINV7.test_positive_derivation) ... ok
+test_positive_seven_stages_each_once (tests.test_analysis_contracts.TestINV7.test_positive_seven_stages_each_once) ... ok
+test_analysis_error_fields (tests.test_analysis_contracts.TestINV8.test_analysis_error_fields) ... ok
+test_error_kind_enum (tests.test_analysis_contracts.TestINV8.test_error_kind_enum) ... ok
+test_error_stage_enum (tests.test_analysis_contracts.TestINV8.test_error_stage_enum) ... ok
+test_negative_invalid_stage_status (tests.test_analysis_contracts.TestINV8.test_negative_invalid_stage_status) ... ok
+test_negative_invalid_status (tests.test_analysis_contracts.TestINV8.test_negative_invalid_status) ... ok
+test_negative_invalid_stop_reason (tests.test_analysis_contracts.TestINV8.test_negative_invalid_stop_reason) ... ok
+test_negative_stop_detail_without_cancelled (tests.test_analysis_contracts.TestINV8.test_negative_stop_detail_without_cancelled) ... ok
+test_positive_valid_enums (tests.test_analysis_contracts.TestINV8.test_positive_valid_enums) ... ok
+test_stop_detail_only_when_cancelled (tests.test_analysis_contracts.TestINV8.test_stop_detail_only_when_cancelled) ... ok
+test_stop_reason_and_detail_enums (tests.test_analysis_contracts.TestINV8.test_stop_reason_and_detail_enums) ... ok
+test_compute_input_hash_deterministic (tests.test_analysis_contracts.TestInputManifest.test_compute_input_hash_deterministic) ... ok
+test_entry_fields (tests.test_analysis_contracts.TestInputManifest.test_entry_fields) ... ok
+test_input_hash_order_sensitive (tests.test_analysis_contracts.TestInputManifest.test_input_hash_order_sensitive) ... ok
+test_skipped_requires_reason (tests.test_analysis_contracts.TestInputManifest.test_skipped_requires_reason) ... ok
+test_request_identity_fields (tests.test_analysis_contracts.TestModelCallIdentity.test_request_identity_fields) ... ok
+test_response_identity (tests.test_analysis_contracts.TestModelCallIdentity.test_response_identity) ... ok
+test_envelope_fields (tests.test_analysis_contracts.TestSubmissionPayload.test_envelope_fields) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 0.052s
+
+OK
