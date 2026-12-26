@@ -1,0 +1,6 @@
+BASE_contracts rc=0 ['Ran 44 tests in 0.001s', 'OK'] fails=[]
+BASE_imports rc=0 ['Ran 6 tests in 0.081s', 'OK'] fails=[]
+MUT_B_gates_import_now rc=1 ['Ran 6 tests in 0.057s', 'FAILED (failures=1)'] fails=['test_no_banned_imports']
+MUT_D_validator_returns_empty rc=1 ['Ran 44 tests in 0.003s', 'FAILED (failures=17)'] fails=['test_negative_complete_with_stop_reason', 'test_negative_ok_with_skipped', 'test_negative_degraded_with_skipped', 'test_negative_degraded_with_stop_reason', 'test_negative_stopped_without_skipped', 'test_negative_stopped_without_stop_reason']
+MUT_E_drop_INV1_stop_rule rc=0 ['Ran 44 tests in 0.001s', 'OK'] fails=[]
+NEGCTL_B_DONE
